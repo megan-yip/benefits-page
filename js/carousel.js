@@ -21,7 +21,7 @@
 
   /* ── Photo slots: try other extensions, then fall back to the placeholder ── */
   function watchImage(img) {
-    var media = img.closest('.slide-media, .story-avatar');
+    var media = img.closest('.slide-media');
     var match = img.getAttribute('src').match(/^(.*)\.([a-z0-9]+)$/i);
     var base = match ? match[1] : null;
     var tried = 0;
