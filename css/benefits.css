@@ -353,27 +353,24 @@
 .page-benefits .card.story-card {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 2rem;
   width: 100%;
   margin: 0;
-  padding: 0;
-  overflow: hidden;
 }
 
-/* The photo fills its half of the card edge to edge. Reuses the slider's photo slot, so the
-   same file-name fallback and "Photo coming soon" placeholder apply. */
+/* The photo fills its half of the card. Reuses the slider's photo slot, so the same
+   file-name fallback and "Photo coming soon" placeholder apply. */
 .story-photo {
   aspect-ratio: auto;
   min-height: 21rem;
   height: 100%;
-  border: 0;
-  border-radius: 0;
   box-shadow: none;
 }
 
 .story-body {
   display: flex;
   flex-direction: column;
-  padding: 2rem 2rem 1.75rem;
+  padding: 0.5rem 0 0.25rem;
 }
 
 .story-mark {
@@ -408,9 +405,9 @@
 
 @media (max-width: 720px) {
   /* Photo on top, quote below */
-  .page-benefits .card.story-card { grid-template-columns: minmax(0, 1fr); }
+  .page-benefits .card.story-card { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .story-photo { min-height: 0; height: auto; aspect-ratio: 4 / 3; }
-  .story-body { padding: 1.5rem; }
+  .story-body { padding: 0; }
 }
 
 /* ── Employee resource communities ──
@@ -616,9 +613,14 @@
 .toc-home:hover { text-decoration: underline; }
 .is-home .toc-home { visibility: hidden; }
 
+.toc-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
 .toc-link {
   display: block;
-  padding: 0.6rem 0.85rem;
+  padding: 0.7rem 0.95rem;
   border-radius: 10px;
   font-size: 1rem;
   font-weight: 600;
@@ -779,4 +781,64 @@
 @media (prefers-reduced-motion: reduce) {
   .js .pane.is-entering { animation: none; }
   .toc-link { transition: none; }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Open layout
+   Inside the panes, content sits directly on the page and each section is separated by a
+   soft grey line, instead of being boxed into white cards.
+   ═══════════════════════════════════════════════════════════════ */
+.page-benefits .pane .card {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid rgba(17, 48, 83, 0.14);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.page-benefits .pane .card.coverage-card,
+.page-benefits .pane .card.coverage-compact,
+.page-benefits .pane .card.benefit-group,
+.page-benefits .pane .card.timeoff-card {
+  padding: 1.75rem 0 0.5rem;
+}
+
+/* Stories read as photo + quote, so no line above them */
+.page-benefits .pane .card.story-card {
+  border-top: 0;
+  padding: 0;
+}
+
+/* More room between sections now that there are no card edges */
+.pane .coverage-duo { gap: 2.5rem; margin-top: 1.75rem; }
+.pane .benefit-groups { gap: 2.25rem 2.5rem; }
+.pane .timeoff-grid { gap: 2.25rem 2.5rem; }
+.pane > .coverage-card { margin-top: 2.25rem; }
+
+/* Time-off items were centered inside cards; left-align them to match the rest */
+.page-benefits .pane .card.timeoff-card {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.page-benefits .pane .timeoff-card h3,
+.page-benefits .pane .timeoff-card .tip-body,
+.page-benefits .pane .timeoff-card .tip-body p {
+  text-align: left;
+}
+
+/* The section title no longer needs its own underline: the line above the section does that job */
+.pane .benefit-group h3 {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+@media (max-width: 720px) {
+  .page-benefits .pane .card.coverage-card,
+  .page-benefits .pane .card.coverage-compact,
+  .page-benefits .pane .card.benefit-group,
+  .page-benefits .pane .card.timeoff-card { padding: 1.5rem 0 0.25rem; }
+  .pane .coverage-duo,
+  .pane .benefit-groups,
+  .pane .timeoff-grid { gap: 1.75rem; }
 }
