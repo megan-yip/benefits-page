@@ -1,5 +1,5 @@
 /**
- * Photo sliders ([data-carousel]).
+ * Sliders ([data-carousel]): the Global Impact Day / ERC photo sliders and the spotlight story sliders.
  *
  * The track is a native scroll-snap container, so touch swiping, trackpads and
  * keyboard arrows (when the track is focused) work with no JS. This script adds
@@ -21,7 +21,7 @@
 
   /* ── Photo slots: try other extensions, then fall back to the placeholder ── */
   function watchImage(img) {
-    var media = img.closest('.slide-media');
+    var media = img.closest('.slide-media, .story-avatar');
     var match = img.getAttribute('src').match(/^(.*)\.([a-z0-9]+)$/i);
     var base = match ? match[1] : null;
     var tried = 0;
@@ -84,7 +84,7 @@
           var b = document.createElement('button');
           b.type = 'button';
           b.className = 'carousel-dot';
-          b.setAttribute('aria-label', 'Go to photo set ' + (index + 1) + ' of ' + pages);
+          b.setAttribute('aria-label', 'Go to page ' + (index + 1) + ' of ' + pages);
           b.addEventListener('click', function () { goTo(index); });
           dotsWrap.appendChild(b);
           dots.push(b);
