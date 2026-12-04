@@ -10,27 +10,12 @@
 </head>
 <body class="page-index page-benefits">
 
-  <nav class="page-nav minimal" id="top" aria-label="Page sections">
-    <div class="page-nav-inner">
-      <a href="#enroll">Enrolling</a>
-      <a href="#medical">Medical plans</a>
-      <a href="#premiums">Premiums</a>
-      <a href="#hsa">H$A 101</a>
-      <a href="#timeoff">Time off</a>
-      <a href="#more">More benefits</a>
-      <a href="#impact">Global Impact Day</a>
-      <a href="#communities">Communities</a>
-      <a href="#contact">Questions</a>
-    </div>
-  </nav>
-
   <header class="hero hero-centered">
     <div class="hero-inner">
       <h1 class="gradient-title">Benefits guide</h1>
       <p class="lead">Box offers benefits to support you at every stage of life. Here's everything you need to know about your 2026 US benefits.</p>
       <div class="hero-actions">
-        <a class="btn" href="https://benefitsatbox.com" target="_blank" rel="noopener noreferrer">Go to BenefitsAtBox.com</a>
-        <a class="btn btn-secondary" href="2026-US-Benefits-Guide.pdf" target="_blank" rel="noopener">Download the PDF</a>
+        <a class="btn" href="2026-US-Benefits-Guide.pdf" target="_blank" rel="noopener">Download the PDF</a>
       </div>
 
       <div class="glance-grid" aria-label="Benefits at a glance">
@@ -43,10 +28,6 @@
           <div class="glance-label">to enroll after your start date</div>
         </div>
         <div class="card glance-card">
-          <div class="glance-value">Up to $2,000</div>
-          <div class="glance-label">HSA contribution from Box (H$A High, covering dependents)</div>
-        </div>
-        <div class="card glance-card">
           <div class="glance-value">15%</div>
           <div class="glance-label">discount on Box stock through the ESPP</div>
         </div>
@@ -56,534 +37,380 @@
 
   <main>
 
-    <section id="enroll">
-      <h2>Benefits for all Boxers</h2>
-      <p class="section-intro">
-        Regular full-time and part-time Boxers scheduled to work more than 20 hours per week are eligible for benefits. Some benefits, such as basic life and disability insurance, are provided by Box at no cost to you. For others, including medical, dental, and vision coverage, you and Box share in the cost.
-      </p>
-
-      <div class="prep-grid">
-        <div class="prep-step">
-          <div class="prep-step-header">
-            <span class="prep-badge"><span class="badge-num">1</span></span>
-            <h3>Enroll within 30 days</h3>
-          </div>
-          <div class="rich-body">Visit <a href="https://benefitsatbox.com" target="_blank" rel="noopener noreferrer">BenefitsAtBox.com</a> to learn more about your health plan options and enroll within 30 days of your start date. Register using <strong>Box</strong> as the company key or access the site via SSO from your Okta desktop. The coverage you choose is effective as of your first day of work.</div>
+    <div class="explorer is-home">
+      <nav class="toc" aria-label="Benefits categories">
+        <a class="toc-home" href="#home">&larr; Home</a>
+        <div class="toc-list" role="tablist" aria-orientation="vertical">
+          <a class="toc-link" role="tab" id="tab-health" href="#health" aria-controls="health" aria-selected="false" tabindex="-1">Health and wellness</a>
+          <a class="toc-link" role="tab" id="tab-financial" href="#financial" aria-controls="financial" aria-selected="false" tabindex="-1">Financial wellbeing</a>
+          <a class="toc-link" role="tab" id="tab-flexibility" href="#flexibility" aria-controls="flexibility" aria-selected="false" tabindex="-1">Flexibility and time off</a>
+          <a class="toc-link" role="tab" id="tab-development" href="#development" aria-controls="development" aria-selected="false" tabindex="-1">Personal development</a>
+          <a class="toc-link" role="tab" id="tab-community" href="#community" aria-controls="community" aria-selected="false" tabindex="-1">Community</a>
         </div>
-        <div class="prep-step">
-          <div class="prep-step-header">
-            <span class="prep-badge"><span class="badge-num">2</span></span>
-            <h3>Learn your options</h3>
-          </div>
-          <div class="rich-body">Health plan information is provided during new hire orientation and onboarding. For more details, including summary plan descriptions, visit <a href="https://benefitsatbox.com" target="_blank" rel="noopener noreferrer">BenefitsAtBox.com</a>.</div>
-        </div>
-        <div class="prep-step">
-          <div class="prep-step-header">
-            <span class="prep-badge"><span class="badge-num">3</span></span>
-            <h3>Add eligible dependents</h3>
-          </div>
-          <div class="rich-body">You can enroll eligible family members in your Box benefits. Eligible dependents include your spouse or domestic partner, your children up to age 26, and your disabled dependent children of any age.</div>
-        </div>
-        <div class="prep-step">
-          <div class="prep-step-header">
-            <span class="prep-badge"><span class="badge-num">4</span></span>
-            <h3>Update after life events</h3>
-          </div>
-          <div class="rich-body">Certain events, such as marriage, divorce, birth, and adoption, allow you to make changes to your benefits mid-year. If you experience a qualified life event, you have 30 days to make corresponding changes at BenefitsAtBox.com. You will need to provide proof of the event, such as a marriage or birth certificate.</div>
-        </div>
-      </div>
+      </nav>
 
-      <div class="callout callout-warn enroll-callout">
-        <strong>Don't miss the deadline.</strong> If you miss the deadline to enroll and you do not waive medical coverage, you will be automatically enrolled in employee-only coverage on the H$A High plan. Your next opportunity to enroll or make changes will be during the annual open enrollment period, unless you experience a qualified life event.
-      </div>
-    </section>
+      <div class="panes">
+        <div class="pane" id="home">
+          <h2>Benefits for all Boxers</h2>
+          <p class="section-intro">
+            Regular full-time and part-time Boxers scheduled to work more than 20 hours per week are eligible for benefits. Some benefits, such as basic life and disability insurance, are provided by Box at no cost to you. For others, including medical, dental, and vision coverage, you and Box share in the cost.
+          </p>
 
-    <section id="medical">
-      <h2>Medical plan comparison</h2>
-      <p class="section-intro">
-        Here's a comparison of plan features and your costs for common services when you use <strong>in-network providers</strong>. The PPO and H$A plans provide out-of-network coverage as well, but your costs will be significantly higher. The Kaiser plan doesn't cover out-of-network services except for emergencies.
-      </p>
-
-      <p class="scroll-hint" aria-hidden="true">Swipe sideways to compare all plans →</p>
-      <div class="card table-card" tabindex="0" role="region" aria-label="Medical plan comparison table">
-        <table class="plan-table">
-          <thead>
-            <tr>
-              <td class="corner"></td>
-              <th scope="col">PPO</th>
-              <th scope="col">H$A Low</th>
-              <th scope="col">H$A High</th>
-              <th scope="col">Kaiser<span class="th-note">(Northern CA only)</span></th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="group-row"><th scope="colgroup" colspan="5">Plan features</th></tr>
-            <tr>
-              <th scope="row">Annual deductible</th>
-              <td>$500 per person<br />$1,500 family</td>
-              <td>$1,800 employee only<br />$3,600 if covering dependents</td>
-              <td>$4,000 employee only<br />$8,000 if covering dependents</td>
-              <td>None</td>
-            </tr>
-            <tr>
-              <th scope="row">Annual out-of-pocket maximum</th>
-              <td>$3,000 per person<br />$6,000 family</td>
-              <td>$3,600 employee only<br />$7,200 if covering dependents</td>
-              <td>$5,000 employee only<br />$10,000 if covering dependents</td>
-              <td>$1,500 per person<br />$3,000 family</td>
-            </tr>
-            <tr>
-              <th scope="row">HSA contribution from Box<span class="asterisk">*</span></th>
-              <td>None</td>
-              <td>$750 employee only<br />$1,500 if covering dependents</td>
-              <td>$1,000 employee only<br />$2,000 if covering dependents</td>
-              <td>None</td>
-            </tr>
-
-            <tr class="group-row"><th scope="colgroup" colspan="5">Covered services — you pay</th></tr>
-            <tr>
-              <th scope="row">Preventive care</th>
-              <td>$0</td>
-              <td colspan="2" class="merged">$0</td>
-              <td>$0</td>
-            </tr>
-            <tr>
-              <th scope="row">Doctor office visits</th>
-              <td>$20 copay</td>
-              <td colspan="2" rowspan="3" class="merged">10% after deductible</td>
-              <td>$20 copay</td>
-            </tr>
-            <tr>
-              <th scope="row">Labs</th>
-              <td>10% after deductible</td>
-              <td>$0</td>
-            </tr>
-            <tr>
-              <th scope="row">Urgent care</th>
-              <td>$20 copay</td>
-              <td>$20 copay</td>
-            </tr>
-
-            <tr class="group-row"><th scope="colgroup" colspan="5">Prescription drugs</th></tr>
-            <tr>
-              <th scope="row">Preventive</th>
-              <td>$0</td>
-              <td colspan="2" class="merged">$0</td>
-              <td>Same as other drugs</td>
-            </tr>
-            <tr>
-              <th scope="row">Generic <span class="th-sub">(30-day supply)</span></th>
-              <td>$10 copay</td>
-              <td colspan="2" class="merged">$10 copay after deductible</td>
-              <td>$10 copay</td>
-            </tr>
-            <tr>
-              <th scope="row">Preferred brand <span class="th-sub">(30-day supply)</span></th>
-              <td>$30 copay</td>
-              <td colspan="2" class="merged">$30 copay after deductible</td>
-              <td>$30 copay</td>
-            </tr>
-            <tr>
-              <th scope="row">Non-preferred brand <span class="th-sub">(30-day supply)</span></th>
-              <td>$50 copay</td>
-              <td colspan="2" class="merged">$50 copay after deductible</td>
-              <td>Not covered</td>
-            </tr>
-            <tr>
-              <th scope="row">Specialty <span class="th-sub">(30-day supply)</span></th>
-              <td>30% ($150 maximum)</td>
-              <td colspan="2" class="merged">30% after deductible</td>
-              <td>20% ($250 maximum)</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="table-footnote"><span class="asterisk">*</span> Box contributes to your HSA on a quarterly basis (in January, April, July, and October). Contributions from Box are prorated based on when you enroll and open your HSA.</p>
-    </section>
-
-    <section id="premiums">
-      <h2>2026 per-pay-period health care premiums</h2>
-      <p class="section-intro">
-        Choose the group that matches your role to see what you'll pay each pay period for medical, dental, and vision coverage.
-      </p>
-
-      <div class="tabs" role="tablist" aria-label="Premium rates by employee type">
-        <button class="tab" role="tab" id="tab-salaried" aria-controls="panel-salaried" aria-selected="true" type="button">Salaried Boxers</button>
-        <button class="tab" role="tab" id="tab-hourly" aria-controls="panel-hourly" aria-selected="false" type="button">Hourly Boxers</button>
-      </div>
-
-      <p class="scroll-hint" aria-hidden="true">Swipe sideways to see all coverage options →</p>
-
-      <div class="premium-panel" id="panel-salaried" role="tabpanel" aria-labelledby="tab-salaried">
-        <h3 class="panel-title">Salaried Boxers</h3>
-        <div class="card table-card" tabindex="0" role="region" aria-label="Premiums for salaried Boxers">
-          <table class="premium-table">
-            <thead>
-              <tr>
-                <td class="corner" rowspan="2"></td>
-                <th scope="colgroup" colspan="4" class="grp">Medical</th>
-                <th scope="colgroup" colspan="2" class="grp">Dental</th>
-                <th scope="colgroup" colspan="2" class="grp">Vision</th>
-              </tr>
-              <tr class="sub-head">
-                <th scope="col">PPO</th>
-                <th scope="col">H$A Low</th>
-                <th scope="col">H$A High</th>
-                <th scope="col">Kaiser<span class="th-note">(Northern CA only)</span></th>
-                <th scope="col">Dental Basic</th>
-                <th scope="col">Dental Plus</th>
-                <th scope="col">Vision Basic</th>
-                <th scope="col">Vision Plus</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Employee only</th>
-                <td>$90.74</td><td>$52.60</td><td>$0</td><td>$58.02</td><td>$4.93</td><td>$6.94</td><td>$1.14</td><td>$9.65</td>
-              </tr>
-              <tr>
-                <th scope="row">Employee + spouse</th>
-                <td>$199.23</td><td>$115.73</td><td>$21.62</td><td>$180.08</td><td>$12.05</td><td>$15.94</td><td>$2.27</td><td>$17.02</td>
-              </tr>
-              <tr>
-                <th scope="row">Employee + child(ren)</th>
-                <td>$163.07</td><td>$94.68</td><td>$17.69</td><td>$146.93</td><td>$17.52</td><td>$22.77</td><td>$2.27</td><td>$17.59</td>
-              </tr>
-              <tr>
-                <th scope="row">Family</th>
-                <td>$303.12</td><td>$163.07</td><td>$30.46</td><td>$258.44</td><td>$23.55</td><td>$30.71</td><td>$3.97</td><td>$27.80</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <div class="premium-panel" id="panel-hourly" role="tabpanel" aria-labelledby="tab-hourly">
-        <h3 class="panel-title">Hourly Boxers</h3>
-        <div class="card table-card" tabindex="0" role="region" aria-label="Premiums for hourly Boxers">
-          <table class="premium-table">
-            <thead>
-              <tr>
-                <td class="corner" rowspan="2"></td>
-                <th scope="colgroup" colspan="4" class="grp">Medical</th>
-                <th scope="colgroup" colspan="2" class="grp">Dental</th>
-                <th scope="colgroup" colspan="2" class="grp">Vision</th>
-              </tr>
-              <tr class="sub-head">
-                <th scope="col">PPO</th>
-                <th scope="col">H$A Low</th>
-                <th scope="col">H$A High</th>
-                <th scope="col">Kaiser<span class="th-note">(Northern CA only)</span></th>
-                <th scope="col">Dental Basic</th>
-                <th scope="col">Dental Plus</th>
-                <th scope="col">Vision Basic</th>
-                <th scope="col">Vision Plus</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Employee only</th>
-                <td>$94.68</td><td>$54.89</td><td>$0</td><td>$60.54</td><td>$5.14</td><td>$7.24</td><td>$1.18</td><td>$10.06</td>
-              </tr>
-              <tr>
-                <th scope="row">Employee + spouse</th>
-                <td>$207.90</td><td>$120.76</td><td>$22.56</td><td>$187.91</td><td>$12.57</td><td>$16.64</td><td>$2.37</td><td>$17.76</td>
-              </tr>
-              <tr>
-                <th scope="row">Employee + child(ren)</th>
-                <td>$170.16</td><td>$98.80</td><td>$18.46</td><td>$153.32</td><td>$18.28</td><td>$23.76</td><td>$2.37</td><td>$18.35</td>
-              </tr>
-              <tr>
-                <th scope="row">Family</th>
-                <td>$316.30</td><td>$170.16</td><td>$31.79</td><td>$269.68</td><td>$24.57</td><td>$32.05</td><td>$4.14</td><td>$29.01</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <div class="callout callout-info premium-note">
-        Please note, there are two sets of rates for 2026 only, due to a paycheck schedule change. The annual amounts are the same for all Boxers.
-      </div>
-    </section>
-
-    <section id="hsa">
-      <div class="hsa-card">
-        <div class="hsa-heading">
-          <h2>H$A 101</h2>
-          <p class="hsa-kicker">What's so great about an H$A plan? It's right there in the name!</p>
-        </div>
-        <div class="hsa-body">
-          <p>A Health Savings Account, or HSA, is a special savings tool that helps you build a balance for current or future health care needs. If you enroll in the H$A Low or H$A High plan and meet eligibility requirements, an HSA will be opened in your name.</p>
-          <p>You can contribute to the account, then use the funds to pay for health care costs. You don't pay federal taxes on contributions, eligible withdrawals, or investment earnings. The account is always yours and funds are never forfeited.</p>
-          <p><strong>The best part? Box will also contribute to your HSA — that's free money that's yours to keep.</strong></p>
-          <a class="btn btn-light" href="https://www.optumbank.com" target="_blank" rel="noopener noreferrer">Learn more at Optum Bank</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="timeoff">
-      <h2>Time off to recharge and give back</h2>
-      <p class="section-intro">
-        Box supports you in taking the time you need, whether that's to rest, celebrate, volunteer, or step away for a longer break.
-      </p>
-
-      <div class="tips-grid timeoff-grid">
-        <div class="card tip-card timeoff-card">
-          <span class="timeoff-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-          </span>
-          <h3>Flexible time off</h3>
-          <div class="tip-body"><p>Unlimited for exempt Boxers.</p></div>
-        </div>
-
-        <div class="card tip-card timeoff-card">
-          <span class="timeoff-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-          </span>
-          <h3>Volunteer time off</h3>
-          <div class="tip-body"><p>3 days a year to volunteer and give back to your community.</p></div>
-        </div>
-
-        <div class="card tip-card timeoff-card">
-          <span class="timeoff-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
-          </span>
-          <h3>Birthday PTO</h3>
-          <div class="tip-body"><p>1 day of PTO to celebrate your birthday.</p></div>
-        </div>
-
-        <div class="card tip-card timeoff-card">
-          <span class="timeoff-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          </span>
-          <h3>Sabbatical program</h3>
-          <div class="tip-body"><p>Up to 4 weeks of time off for eligible Boxers who complete 7 years of service.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="more">
-      <h2>More Box benefits</h2>
-      <p class="section-intro">
-        Here's a quick summary of other benefits Box has to offer. Visit <a href="https://benefitsatbox.com" target="_blank" rel="noopener noreferrer">BenefitsAtBox.com</a> to learn more about all your benefits.
-      </p>
-
-      <div class="benefit-groups">
-        <div class="card benefit-group">
-          <h3>Health and wellness</h3>
-          <ul class="benefit-list">
-            <li><strong>Flexible spending accounts (FSAs):</strong> Pay for health care or dependent care with pre-tax dollars. Contribute up to IRS maximums through pre-tax paycheck deductions. FSAs are use-it-or-lose-it — you forfeit unused account balances.</li>
-            <li><strong>Modern Health coaching and therapy:</strong> Free virtual visits with certified mental health coaches (10 sessions per year) and licensed therapists (10 sessions per year).</li>
-          </ul>
-        </div>
-
-        <div class="card benefit-group">
-          <h3>Family-building and hormonal health</h3>
-          <ul class="benefit-list">
-            <li><strong>Carrot:</strong> Fertility, family-building, and lifelong hormonal health care, including up to $25,000 for fertility services and $1,000 for hormone replacement therapy.</li>
-          </ul>
-        </div>
-
-        <div class="card benefit-group">
-          <h3>Savings and income protection</h3>
-          <ul class="benefit-list">
-            <li><strong>401(k) retirement plan:</strong> Before- and after-tax savings options.</li>
-            <li><strong>Employee Stock Purchase Plan (ESPP):</strong> Opportunity to buy Box stock at a 15% discount.</li>
-            <li><strong>Life, accident, and disability insurance:</strong> Financial protection for you and your family in case of an unexpected loss of income.</li>
-            <li><strong>Hospital indemnity, critical illness, and accident insurance:</strong> Lump-sum benefits for covered illnesses and injuries.</li>
-            <li><strong>Legal plan:</strong> Legal and financial services, and identity theft protection.</li>
-            <li><strong>Pet insurance:</strong> Coverage options for wellness, accidents, and illness.</li>
-          </ul>
-        </div>
-
-        <div class="card benefit-group">
-          <h3>Perks</h3>
-          <ul class="benefit-list">
-            <li><strong>Subsidized lunch:</strong> Provided in office hubs.</li>
-            <li><strong>Phone subsidy:</strong> $50 per month.</li>
-            <li><strong>Business travel insurance</strong></li>
-            <li><strong>Gym subsidy:</strong> Up to $55 per month.</li>
-            <li><strong>Commuter subsidy:</strong> Up to $50 per month for office-based Boxers.</li>
-            <li><strong>Perkspot:</strong> Discounts on dining, travel, entertainment, and more.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="impact">
-      <h2>Global Impact Day</h2>
-      <p class="section-intro">
-        Global Impact Day is a companywide day off to give back to our communities. It's a day all its own, separate from your volunteer time off, and a big part of life at Box.
-      </p>
-        <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Global Impact Day photos">
-          <ul class="carousel-track" tabindex="0">
-            <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 1 of 5">
-              <figure class="slide-figure">
-                <div class="slide-media photo-placeholder">
-                  <img src="images/global-impact-day/gid-1.jpg" alt="Boxers volunteering on Global Impact Day" loading="lazy" />
-                  <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
-                </div>
-              </figure>
-            </li>
-            <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 2 of 5">
-              <figure class="slide-figure">
-                <div class="slide-media photo-placeholder">
-                  <img src="images/global-impact-day/gid-2.jpg" alt="Boxers volunteering on Global Impact Day" loading="lazy" />
-                  <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
-                </div>
-              </figure>
-            </li>
-            <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 3 of 5">
-              <figure class="slide-figure">
-                <div class="slide-media photo-placeholder">
-                  <img src="images/global-impact-day/gid-3.jpg" alt="Boxers volunteering on Global Impact Day" loading="lazy" />
-                  <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
-                </div>
-              </figure>
-            </li>
-            <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 4 of 5">
-              <figure class="slide-figure">
-                <div class="slide-media photo-placeholder">
-                  <img src="images/global-impact-day/gid-4.jpg" alt="Boxers volunteering on Global Impact Day" loading="lazy" />
-                  <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
-                </div>
-              </figure>
-            </li>
-            <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 5 of 5">
-              <figure class="slide-figure">
-                <div class="slide-media photo-placeholder">
-                  <img src="images/global-impact-day/gid-5.jpg" alt="Boxers volunteering on Global Impact Day" loading="lazy" />
-                  <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
-                </div>
-              </figure>
-            </li>
-          </ul>
-          <div class="carousel-controls">
-            <button class="carousel-btn carousel-prev" type="button" aria-label="Previous photos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
-            <div class="carousel-dots" role="group" aria-label="Choose photos"></div>
-            <button class="carousel-btn carousel-next" type="button" aria-label="Next photos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
-          </div>
-        </div>
-    </section>
-
-    <section id="communities">
-      <h2>Employee resource communities</h2>
-      <p class="section-intro">
-        Our Employee Resource Communities (ERCs) are employee-led affinity groups that support a culture of belonging globally. Available both remotely and across office locations, ERCs bring Box culture and values to each region while remaining inclusive of Boxers worldwide. All Boxers are welcome and encouraged to engage in ERC programming and events.
-      </p>
-        <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Employee resource community photos">
-          <ul class="carousel-track" tabindex="0">
-            <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 1 of 5">
-              <figure class="slide-figure">
-                <div class="slide-media photo-placeholder">
-                  <img src="images/communities/erc-1.jpg" alt="Boxers at an Employee Resource Community event" loading="lazy" />
-                  <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
-                </div>
-              </figure>
-            </li>
-            <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 2 of 5">
-              <figure class="slide-figure">
-                <div class="slide-media photo-placeholder">
-                  <img src="images/communities/erc-2.jpg" alt="Boxers at an Employee Resource Community event" loading="lazy" />
-                  <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
-                </div>
-              </figure>
-            </li>
-            <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 3 of 5">
-              <figure class="slide-figure">
-                <div class="slide-media photo-placeholder">
-                  <img src="images/communities/erc-3.jpg" alt="Boxers at an Employee Resource Community event" loading="lazy" />
-                  <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
-                </div>
-              </figure>
-            </li>
-            <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 4 of 5">
-              <figure class="slide-figure">
-                <div class="slide-media photo-placeholder">
-                  <img src="images/communities/erc-4.jpg" alt="Boxers at an Employee Resource Community event" loading="lazy" />
-                  <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
-                </div>
-              </figure>
-            </li>
-            <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 5 of 5">
-              <figure class="slide-figure">
-                <div class="slide-media photo-placeholder">
-                  <img src="images/communities/erc-5.jpg" alt="Boxers at an Employee Resource Community event" loading="lazy" />
-                  <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
-                </div>
-              </figure>
-            </li>
-          </ul>
-          <div class="carousel-controls">
-            <button class="carousel-btn carousel-prev" type="button" aria-label="Previous photos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
-            <div class="carousel-dots" role="group" aria-label="Choose photos"></div>
-            <button class="carousel-btn carousel-next" type="button" aria-label="Next photos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+          <div class="prep-grid">
+            <div class="prep-step">
+              <div class="prep-step-header">
+                <h3>Enroll within 30 days</h3>
+              </div>
+              <div class="rich-body">Visit <a href="https://benefitsatbox.com" target="_blank" rel="noopener noreferrer">BenefitsAtBox.com</a> to learn more about your health plan options and enroll within 30 days of your start date. Register using <strong>Box</strong> as the company key or access the site via SSO from your Okta desktop. The coverage you choose is effective as of your first day of work.</div>
+            </div>
+            <div class="prep-step">
+              <div class="prep-step-header">
+                <h3>Learn your options</h3>
+              </div>
+              <div class="rich-body">Health plan information is provided during new hire orientation and onboarding. For more details, including summary plan descriptions, visit <a href="https://benefitsatbox.com" target="_blank" rel="noopener noreferrer">BenefitsAtBox.com</a>.</div>
+            </div>
+            <div class="prep-step">
+              <div class="prep-step-header">
+                <h3>Add eligible dependents</h3>
+              </div>
+              <div class="rich-body">You can enroll eligible family members in your Box benefits. Eligible dependents include your spouse or domestic partner, your children up to age 26, and your disabled dependent children of any age.</div>
+            </div>
+            <div class="prep-step">
+              <div class="prep-step-header">
+                <h3>Update after life events</h3>
+              </div>
+              <div class="rich-body">Certain events, such as marriage, divorce, birth, and adoption, allow you to make changes to your benefits mid-year. If you experience a qualified life event, you have 30 days to make corresponding changes at BenefitsAtBox.com. You will need to provide proof of the event, such as a marriage or birth certificate.</div>
+            </div>
           </div>
         </div>
 
-      <div class="erc-grid">
-        <div class="erc-item">
-          <img class="erc-logo" src="images/communities/logos/asian-pacific-islanders.png" alt="Asian Pacific Islanders logo" width="220" height="147" loading="lazy" />
-          <h3>Asian Pacific Islanders</h3>
-          <p>A community for Boxers of Asian and Pacific Islander descent and allies, focused on community, advocacy, philanthropy, and personal and professional development.</p>
-        </div>
-        <div class="erc-item">
-          <img class="erc-logo" src="images/communities/logos/boxabilities.png" alt="BoxAbilities logo" width="220" height="147" loading="lazy" />
-          <h3>BoxAbilities</h3>
-          <p>A community that supports in the awareness and education of disabilities and neurodiversities and the promotion of accessibility to build an inclusive community for Boxers and the external community.</p>
-        </div>
-        <div class="erc-item">
-          <img class="erc-logo" src="images/communities/logos/black-excellence-network.png" alt="Black Excellence Network logo" width="220" height="147" loading="lazy" />
-          <h3>Black Excellence Network</h3>
-          <p>A community for Black professionals and allies to connect, thrive, and support one another at Box and beyond.</p>
-        </div>
-        <div class="erc-item">
-          <img class="erc-logo" src="images/communities/logos/box-vets.png" alt="Box Vets logo" width="220" height="147" loading="lazy" />
-          <h3>Box Vets</h3>
-          <p>A community that connects service members and allies to recognize internal veteran talent and raise Box awareness among the external veteran community.</p>
-        </div>
-        <div class="erc-item">
-          <img class="erc-logo" src="images/communities/logos/box-womens-network.png" alt="Box Women&#39;s Network logo" width="220" height="147" loading="lazy" />
-          <h3>Box Women&#39;s Network</h3>
-          <p>A community of support to connect, educate, inspire, and advocate for women at Box.</p>
-        </div>
-        <div class="erc-item">
-          <img class="erc-logo" src="images/communities/logos/families-at-box.png" alt="Families at Box logo" width="220" height="147" loading="lazy" />
-          <h3>Families at Box</h3>
-          <p>A community that supports Boxers and their children, partners, parents, and more.</p>
-        </div>
-        <div class="erc-item">
-          <img class="erc-logo" src="images/communities/logos/somos-box.png" alt="Somos Box logo" width="220" height="147" loading="lazy" />
-          <h3>Somos Box</h3>
-          <p>A community that supports Latinx and Hispanic Boxers and allies through building an environment that attracts, develops, and retains talent at Box.</p>
-        </div>
-        <div class="erc-item">
-          <img class="erc-logo" src="images/communities/logos/mosaic.png" alt="Mosaic logo" width="220" height="147" loading="lazy" />
-          <h3>Mosaic</h3>
-          <p>An EMEA-based community that provides support and builds awareness that facilitates and celebrates our multicultural offices and landscape.</p>
-        </div>
-        <div class="erc-item">
-          <img class="erc-logo" src="images/communities/logos/pride.png" alt="Pride logo" width="220" height="147" loading="lazy" />
-          <h3>Pride</h3>
-          <p>A community of support for LGBTQIA+ Boxers and allies that leverages the power and drive of Boxers to build a better community for all.</p>
-        </div>
-        <div class="erc-item">
-          <img class="erc-logo" src="images/communities/logos/women-in-tech.png" alt="Women in Tech logo" width="220" height="147" loading="lazy" />
-          <h3>Women in Tech</h3>
-          <p>A community for women in engineering, product, or technical positions and a partner ERC to Box Women&#39;s Network.</p>
-        </div>
-        <div class="erc-item">
-          <img class="erc-logo" src="images/communities/logos/young-professionals-network.png" alt="Young Professionals Network logo" width="220" height="147" loading="lazy" />
-          <h3>Young Professionals Network</h3>
-          <p>A community that supports young professionals through a variety of developmental and mentorship opportunities.</p>
-        </div>
-      </div>
+        <div class="pane" id="health" role="tabpanel" aria-labelledby="tab-health">
+          <h2>Health and wellness</h2>
+          <p class="section-intro">
+            Box offers medical, dental, and vision coverage for you and your eligible dependents, along with programs that support your overall well-being.
+          </p>
 
-      <div class="erc-cta">
-        <a class="btn" href="https://www.box.com/about-us/belonging" target="_blank" rel="noopener noreferrer">Learn more about Belonging at Box</a>
+          <div class="card coverage-card">
+            <span class="timeoff-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3" ry="3"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+            <h3>Medical</h3>
+            <p class="coverage-lead">Choose from four medical plans.</p>
+            <ul class="plan-pills" aria-label="Medical plans">
+              <li>PPO</li>
+              <li>H$A Low</li>
+              <li>H$A High</li>
+              <li>Kaiser <span class="pill-note">Northern CA only</span></li>
+            </ul>
+            <h3 class="coverage-subhead">Covered services</h3>
+            <ul class="coverage-list">
+              <li>Preventive care</li>
+              <li>Doctor office visits</li>
+              <li>Labs</li>
+              <li>Urgent care</li>
+              <li>Prescription drugs, including generic, preferred brand, and specialty medications</li>
+            </ul>
+            <p class="coverage-note">The PPO and H$A plans also provide out-of-network coverage, but your costs will be significantly higher. The Kaiser plan doesn't cover out-of-network services except for emergencies.</p>
+            <p class="coverage-note">For full plan details and summary plan descriptions, visit <a href="https://benefitsatbox.com" target="_blank" rel="noopener noreferrer">BenefitsAtBox.com</a>.</p>
+          </div>
+
+          <div class="coverage-duo">
+            <div class="card coverage-card coverage-compact">
+              <span class="timeoff-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></span>
+              <h3>Dental</h3>
+              <p class="coverage-lead">Choose between two dental plans.</p>
+              <ul class="plan-pills" aria-label="Dental plans">
+                <li>Dental Basic</li>
+                <li>Dental Plus</li>
+              </ul>
+              <p class="coverage-note">Compare what each plan covers at <a href="https://benefitsatbox.com" target="_blank" rel="noopener noreferrer">BenefitsAtBox.com</a>.</p>
+            </div>
+            <div class="card coverage-card coverage-compact">
+              <span class="timeoff-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+              <h3>Vision</h3>
+              <p class="coverage-lead">Choose between two vision plans.</p>
+              <ul class="plan-pills" aria-label="Vision plans">
+                <li>Vision Basic</li>
+                <li>Vision Plus</li>
+              </ul>
+              <p class="coverage-note">Compare what each plan covers at <a href="https://benefitsatbox.com" target="_blank" rel="noopener noreferrer">BenefitsAtBox.com</a>.</p>
+            </div>
+          </div>
+
+          <h3 class="pane-sub">More ways we support your health</h3>
+          <div class="benefit-groups">
+            <div class="card benefit-group">
+              <h3>Wellness and health accounts</h3>
+              <ul class="benefit-list">
+                <li><strong>Flexible spending accounts (FSAs):</strong> Pay for health care or dependent care with pre-tax dollars. Contribute up to IRS maximums through pre-tax paycheck deductions. FSAs are use-it-or-lose-it — you forfeit unused account balances.</li>
+                <li><strong>Modern Health coaching and therapy:</strong> Free virtual visits with certified mental health coaches (10 sessions per year) and licensed therapists (10 sessions per year).</li>
+              </ul>
+            </div>
+            <div class="card benefit-group">
+              <h3>Family-building and hormonal health</h3>
+              <ul class="benefit-list">
+                <li><strong>Carrot:</strong> Fertility, family-building, and lifelong hormonal health care, including up to $25,000 for fertility services and $1,000 for hormone replacement therapy.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="pane" id="financial" role="tabpanel" aria-labelledby="tab-financial">
+          <h2>Financial wellbeing</h2>
+          <p class="section-intro">
+            Benefits that help you save for the future, protect your income, and make everyday life more affordable.
+          </p>
+
+          <div class="benefit-groups">
+            <div class="card benefit-group">
+              <h3>Savings and income protection</h3>
+              <ul class="benefit-list">
+                <li><strong>401(k) retirement plan:</strong> Before- and after-tax savings options.</li>
+                <li><strong>Employee Stock Purchase Plan (ESPP):</strong> Opportunity to buy Box stock at a 15% discount.</li>
+                <li><strong>Life, accident, and disability insurance:</strong> Financial protection for you and your family in case of an unexpected loss of income.</li>
+                <li><strong>Hospital indemnity, critical illness, and accident insurance:</strong> Lump-sum benefits for covered illnesses and injuries.</li>
+                <li><strong>Legal plan:</strong> Legal and financial services, and identity theft protection.</li>
+                <li><strong>Pet insurance:</strong> Coverage options for wellness, accidents, and illness.</li>
+              </ul>
+            </div>
+            <div class="card benefit-group">
+              <h3>Perks and subsidies</h3>
+              <ul class="benefit-list">
+                <li><strong>Subsidized lunch:</strong> Provided in office hubs.</li>
+                <li><strong>Phone subsidy:</strong> $50 per month.</li>
+                <li><strong>Business travel insurance</strong></li>
+                <li><strong>Gym subsidy:</strong> Up to $55 per month.</li>
+                <li><strong>Commuter subsidy:</strong> Up to $50 per month for office-based Boxers.</li>
+                <li><strong>Perkspot:</strong> Discounts on dining, travel, entertainment, and more.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="pane" id="flexibility" role="tabpanel" aria-labelledby="tab-flexibility">
+          <h2>Flexibility and time off</h2>
+          <p class="section-intro">
+            Box supports you in taking the time you need, whether that's to rest, celebrate, volunteer, or step away for a longer break.
+          </p>
+
+          <div class="tips-grid timeoff-grid">
+            <div class="card tip-card timeoff-card">
+              <span class="timeoff-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </span>
+              <h3>Flexible time off</h3>
+              <div class="tip-body"><p>Unlimited for exempt Boxers.</p></div>
+            </div>
+
+            <div class="card tip-card timeoff-card">
+              <span class="timeoff-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </span>
+              <h3>Volunteer time off</h3>
+              <div class="tip-body"><p>3 days a year to volunteer and give back to your community.</p></div>
+            </div>
+
+            <div class="card tip-card timeoff-card">
+              <span class="timeoff-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+              </span>
+              <h3>Birthday PTO</h3>
+              <div class="tip-body"><p>1 day of PTO to celebrate your birthday.</p></div>
+            </div>
+
+            <div class="card tip-card timeoff-card">
+              <span class="timeoff-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+              </span>
+              <h3>Sabbatical program</h3>
+              <div class="tip-body"><p>Up to 4 weeks of time off for eligible Boxers who complete 7 years of service.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pane" id="development" role="tabpanel" aria-labelledby="tab-development">
+          <h2>Personal development</h2>
+          <p class="section-intro">
+            Details about learning and growth at Box are coming soon.
+          </p>
+        </div>
+
+        <div class="pane" id="community" role="tabpanel" aria-labelledby="tab-community">
+          <h2>Community</h2>
+          <p class="section-intro">
+            Community is a big part of life at Box, from giving back together on Global Impact Day to the employee-led groups that bring Boxers together.
+          </p>
+
+          <h3 class="pane-sub">Global Impact Day</h3>
+          <p class="section-intro">
+            Global Impact Day is a companywide day off to give back to our communities. It's a day all its own, separate from your volunteer time off, and a big part of life at Box.
+          </p>
+          <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Global Impact Day photos">
+            <ul class="carousel-track" tabindex="0">
+              <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 1 of 5">
+                <figure class="slide-figure">
+                  <div class="slide-media photo-placeholder">
+                    <img src="images/global-impact-day/gid-1.jpg" alt="Boxers volunteering on Global Impact Day" loading="lazy" />
+                    <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
+                  </div>
+                </figure>
+              </li>
+              <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 2 of 5">
+                <figure class="slide-figure">
+                  <div class="slide-media photo-placeholder">
+                    <img src="images/global-impact-day/gid-2.jpg" alt="Boxers volunteering on Global Impact Day" loading="lazy" />
+                    <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
+                  </div>
+                </figure>
+              </li>
+              <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 3 of 5">
+                <figure class="slide-figure">
+                  <div class="slide-media photo-placeholder">
+                    <img src="images/global-impact-day/gid-3.jpg" alt="Boxers volunteering on Global Impact Day" loading="lazy" />
+                    <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
+                  </div>
+                </figure>
+              </li>
+              <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 4 of 5">
+                <figure class="slide-figure">
+                  <div class="slide-media photo-placeholder">
+                    <img src="images/global-impact-day/gid-4.jpg" alt="Boxers volunteering on Global Impact Day" loading="lazy" />
+                    <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
+                  </div>
+                </figure>
+              </li>
+              <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 5 of 5">
+                <figure class="slide-figure">
+                  <div class="slide-media photo-placeholder">
+                    <img src="images/global-impact-day/gid-5.jpg" alt="Boxers volunteering on Global Impact Day" loading="lazy" />
+                    <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
+                  </div>
+                </figure>
+              </li>
+            </ul>
+            <div class="carousel-controls">
+              <button class="carousel-btn carousel-prev" type="button" aria-label="Previous photos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <div class="carousel-dots" role="group" aria-label="Choose photos"></div>
+              <button class="carousel-btn carousel-next" type="button" aria-label="Next photos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+            </div>
+          </div>
+
+          <h3 class="pane-sub">Employee resource communities</h3>
+          <p class="section-intro">
+            Our Employee Resource Communities (ERCs) are employee-led affinity groups that support a culture of belonging globally. Available both remotely and across office locations, ERCs bring Box culture and values to each region while remaining inclusive of Boxers worldwide. All Boxers are welcome and encouraged to engage in ERC programming and events.
+          </p>
+          <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Employee resource community photos">
+            <ul class="carousel-track" tabindex="0">
+              <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 1 of 5">
+                <figure class="slide-figure">
+                  <div class="slide-media photo-placeholder">
+                    <img src="images/communities/erc-1.jpg" alt="Boxers at an Employee Resource Community event" loading="lazy" />
+                    <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
+                  </div>
+                </figure>
+              </li>
+              <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 2 of 5">
+                <figure class="slide-figure">
+                  <div class="slide-media photo-placeholder">
+                    <img src="images/communities/erc-2.jpg" alt="Boxers at an Employee Resource Community event" loading="lazy" />
+                    <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
+                  </div>
+                </figure>
+              </li>
+              <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 3 of 5">
+                <figure class="slide-figure">
+                  <div class="slide-media photo-placeholder">
+                    <img src="images/communities/erc-3.jpg" alt="Boxers at an Employee Resource Community event" loading="lazy" />
+                    <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
+                  </div>
+                </figure>
+              </li>
+              <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 4 of 5">
+                <figure class="slide-figure">
+                  <div class="slide-media photo-placeholder">
+                    <img src="images/communities/erc-4.jpg" alt="Boxers at an Employee Resource Community event" loading="lazy" />
+                    <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
+                  </div>
+                </figure>
+              </li>
+              <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="Photo 5 of 5">
+                <figure class="slide-figure">
+                  <div class="slide-media photo-placeholder">
+                    <img src="images/communities/erc-5.jpg" alt="Boxers at an Employee Resource Community event" loading="lazy" />
+                    <div class="slide-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><span>Photo coming soon</span></div>
+                  </div>
+                </figure>
+              </li>
+            </ul>
+            <div class="carousel-controls">
+              <button class="carousel-btn carousel-prev" type="button" aria-label="Previous photos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <div class="carousel-dots" role="group" aria-label="Choose photos"></div>
+              <button class="carousel-btn carousel-next" type="button" aria-label="Next photos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+            </div>
+          </div>
+
+          <div class="erc-grid">
+            <div class="erc-item">
+              <img class="erc-logo" src="images/communities/logos/asian-pacific-islanders.png" alt="Asian Pacific Islanders logo" width="220" height="147" loading="lazy" />
+              <h3>Asian Pacific Islanders</h3>
+              <p>A community for Boxers of Asian and Pacific Islander descent and allies, focused on community, advocacy, philanthropy, and personal and professional development.</p>
+            </div>
+            <div class="erc-item">
+              <img class="erc-logo" src="images/communities/logos/boxabilities.png" alt="BoxAbilities logo" width="220" height="147" loading="lazy" />
+              <h3>BoxAbilities</h3>
+              <p>A community that supports in the awareness and education of disabilities and neurodiversities and the promotion of accessibility to build an inclusive community for Boxers and the external community.</p>
+            </div>
+            <div class="erc-item">
+              <img class="erc-logo" src="images/communities/logos/black-excellence-network.png" alt="Black Excellence Network logo" width="220" height="147" loading="lazy" />
+              <h3>Black Excellence Network</h3>
+              <p>A community for Black professionals and allies to connect, thrive, and support one another at Box and beyond.</p>
+            </div>
+            <div class="erc-item">
+              <img class="erc-logo" src="images/communities/logos/box-vets.png" alt="Box Vets logo" width="220" height="147" loading="lazy" />
+              <h3>Box Vets</h3>
+              <p>A community that connects service members and allies to recognize internal veteran talent and raise Box awareness among the external veteran community.</p>
+            </div>
+            <div class="erc-item">
+              <img class="erc-logo" src="images/communities/logos/box-womens-network.png" alt="Box Women&#39;s Network logo" width="220" height="147" loading="lazy" />
+              <h3>Box Women&#39;s Network</h3>
+              <p>A community of support to connect, educate, inspire, and advocate for women at Box.</p>
+            </div>
+            <div class="erc-item">
+              <img class="erc-logo" src="images/communities/logos/families-at-box.png" alt="Families at Box logo" width="220" height="147" loading="lazy" />
+              <h3>Families at Box</h3>
+              <p>A community that supports Boxers and their children, partners, parents, and more.</p>
+            </div>
+            <div class="erc-item">
+              <img class="erc-logo" src="images/communities/logos/somos-box.png" alt="Somos Box logo" width="220" height="147" loading="lazy" />
+              <h3>Somos Box</h3>
+              <p>A community that supports Latinx and Hispanic Boxers and allies through building an environment that attracts, develops, and retains talent at Box.</p>
+            </div>
+            <div class="erc-item">
+              <img class="erc-logo" src="images/communities/logos/mosaic.png" alt="Mosaic logo" width="220" height="147" loading="lazy" />
+              <h3>Mosaic</h3>
+              <p>An EMEA-based community that provides support and builds awareness that facilitates and celebrates our multicultural offices and landscape.</p>
+            </div>
+            <div class="erc-item">
+              <img class="erc-logo" src="images/communities/logos/pride.png" alt="Pride logo" width="220" height="147" loading="lazy" />
+              <h3>Pride</h3>
+              <p>A community of support for LGBTQIA+ Boxers and allies that leverages the power and drive of Boxers to build a better community for all.</p>
+            </div>
+            <div class="erc-item">
+              <img class="erc-logo" src="images/communities/logos/women-in-tech.png" alt="Women in Tech logo" width="220" height="147" loading="lazy" />
+              <h3>Women in Tech</h3>
+              <p>A community for women in engineering, product, or technical positions and a partner ERC to Box Women&#39;s Network.</p>
+            </div>
+            <div class="erc-item">
+              <img class="erc-logo" src="images/communities/logos/young-professionals-network.png" alt="Young Professionals Network logo" width="220" height="147" loading="lazy" />
+              <h3>Young Professionals Network</h3>
+              <p>A community that supports young professionals through a variety of developmental and mentorship opportunities.</p>
+            </div>
+          </div>
+
+          <div class="erc-cta">
+            <a class="btn" href="https://www.box.com/about-us/belonging" target="_blank" rel="noopener noreferrer">Learn more about Belonging at Box</a>
+          </div>
+        </div>
       </div>
-    </section>
+    </div>
 
     <section id="contact">
       <h2>Questions?</h2>
@@ -591,8 +418,7 @@
         If you have questions about medical, dental, and vision benefits, ask Sofia, your 24/7 virtual benefits assistant, at BenefitsAtBox.com. You can also call the Box Benefits Center at <a href="tel:+18885325191">888-532-5191</a>.
       </p>
       <div class="contact-actions">
-        <a class="btn" href="https://benefitsatbox.com" target="_blank" rel="noopener noreferrer">Visit BenefitsAtBox.com</a>
-        <a class="btn btn-secondary" href="tel:+18885325191">Call 888-532-5191</a>
+        <a class="btn" href="tel:+18885325191">Call 888-532-5191</a>
       </div>
     </section>
   </main>
@@ -632,8 +458,7 @@
     </div>
   </footer>
 
-  <script src="js/nav-scroll.js" defer></script>
-  <script src="js/benefits.js" defer></script>
+  <script src="js/toc.js" defer></script>
   <script src="js/carousel.js" defer></script>
 </body>
 </html>

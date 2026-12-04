@@ -27,20 +27,10 @@
   background: var(--brand-blue-pale);
 }
 
-/* White pill for use on dark backgrounds */
-.btn.btn-light {
-  background: #fff;
-  color: var(--brand-navy) !important;
-}
-
-.btn.btn-light:hover {
-  background: var(--brand-blue-pale);
-}
-
 /* ── At a glance ── */
 .glance-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.25rem;
   width: 100%;
   margin-top: 1.25rem;
@@ -84,315 +74,6 @@
 .page-benefits .prep-step .rich-body strong {
   color: var(--text);
 }
-
-.enroll-callout,
-.premium-note {
-  max-width: 46rem;
-  margin: 2.5rem auto 0;
-  font-size: 1rem;
-  line-height: 1.55;
-}
-
-.premium-note {
-  margin-top: 1.5rem;
-  text-align: center;
-}
-
-/* ── Tables ── */
-.page-benefits .card.table-card {
-  padding: 0;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-}
-
-.table-card:focus-visible {
-  outline: 2px solid var(--brand-primary);
-  outline-offset: 2px;
-}
-
-.plan-table,
-.premium-table {
-  width: 100%;
-  border-collapse: separate;
-  border-spacing: 0;
-  font-size: 1rem;
-  line-height: 1.4;
-  color: var(--body-text);
-  font-variant-numeric: tabular-nums;
-}
-
-.plan-table { min-width: 760px; }
-.premium-table { min-width: 820px; }
-
-.plan-table th,
-.plan-table td,
-.premium-table th,
-.premium-table td {
-  padding: 0.85rem 1rem;
-  border-bottom: 1px solid #E3E8EE;
-  border-right: 1px solid #E3E8EE;
-  text-align: left;
-  vertical-align: middle;
-}
-
-.plan-table td:last-child,
-.plan-table th:last-child,
-.premium-table td:last-child,
-.premium-table th:last-child {
-  border-right: none;
-}
-
-.plan-table tbody tr:last-child > *,
-.premium-table tbody tr:last-child > * {
-  border-bottom: none;
-}
-
-/* Blue header, same blue as the portal's primary brand color */
-.plan-table thead th,
-.premium-table thead th.grp,
-.premium-table thead .sub-head th {
-  text-align: center;
-  font-weight: 600;
-}
-
-.plan-table thead th,
-.premium-table thead th.grp {
-  background: var(--brand-primary);
-  color: #fff;
-  border-right-color: rgba(255, 255, 255, 0.35);
-  border-bottom-color: rgba(255, 255, 255, 0.35);
-}
-
-.plan-table thead th { padding: 1rem; font-size: 1.05rem; }
-
-.plan-table thead .corner,
-.premium-table thead .corner {
-  background: #fff;
-  border-bottom-color: #E3E8EE;
-}
-
-.th-note {
-  display: block;
-  font-size: 0.8rem;
-  font-weight: 500;
-  opacity: 0.9;
-  line-height: 1.25;
-}
-
-.premium-table thead .sub-head th {
-  background: var(--brand-blue-pale);
-  color: var(--brand-navy);
-  font-size: 0.92rem;
-  padding: 0.7rem 0.6rem;
-  line-height: 1.25;
-}
-
-.premium-table thead .sub-head .th-note {
-  opacity: 0.8;
-}
-
-/* Row headers */
-.plan-table tbody th[scope="row"],
-.premium-table tbody th[scope="row"] {
-  font-weight: 500;
-  color: var(--muted);
-  background: #fff;
-  white-space: nowrap;
-}
-
-.premium-table tbody th[scope="row"] {
-  font-weight: 600;
-  color: var(--text);
-  white-space: normal;
-  min-width: 9.5rem;
-}
-
-.plan-table tbody th[scope="row"] { min-width: 13rem; }
-
-.th-sub {
-  display: block;
-  font-size: 0.85rem;
-  font-weight: 400;
-  color: var(--muted);
-}
-
-/* Group dividers ("Plan features", "Prescription drugs", ...) */
-.plan-table .group-row th {
-  background: var(--brand-blue-pale);
-  color: var(--brand-navy);
-  font-weight: 700;
-  padding: 0.7rem 1rem;
-}
-
-/* Merged cells span both H$A plans */
-.plan-table td.merged {
-  text-align: center;
-}
-
-.plan-table td { text-align: center; }
-
-/* Sticky first column when the table scrolls sideways on small screens */
-.plan-table tbody th[scope="row"],
-.premium-table tbody th[scope="row"] {
-  position: sticky;
-  left: 0;
-  z-index: 1;
-  box-shadow: 1px 0 0 #E3E8EE;
-}
-
-.plan-table .group-row th {
-  position: sticky;
-  left: 0;
-}
-
-.premium-table td { text-align: center; }
-
-.premium-table tbody tr:nth-child(even) > td,
-.premium-table tbody tr:nth-child(even) > th {
-  background: #FAFCFF;
-}
-
-.asterisk { color: var(--brand-primary); font-weight: 700; }
-
-.table-footnote {
-  max-width: 46rem;
-  margin: 1rem auto 0;
-  font-size: 0.9rem;
-  line-height: 1.5;
-  color: var(--muted);
-}
-
-/* ── Premium tabs ── */
-.tabs {
-  display: none;
-  width: fit-content;
-  margin: 0 auto 1.5rem;
-  padding: 4px;
-  gap: 4px;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  box-shadow: var(--shadow);
-}
-
-.js .tabs { display: flex; }
-
-.tab {
-  appearance: none;
-  border: none;
-  background: transparent;
-  font: inherit;
-  font-size: 1rem;
-  font-weight: 600;
-  letter-spacing: inherit;
-  color: var(--nav-text-color);
-  padding: 0.55rem 1.3rem;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: background 0.15s, color 0.15s;
-}
-
-.tab:hover { color: var(--brand-primary); }
-
-.tab[aria-selected="true"] {
-  background: #2586fc;
-  color: #fff;
-}
-
-.tab[aria-selected="true"]:hover { background: #1859DE; color: #fff; }
-
-.tab:focus-visible {
-  outline: 2px solid var(--brand-primary);
-  outline-offset: 2px;
-}
-
-.premium-panel[hidden] { display: none; }
-
-.premium-panel + .premium-panel { margin-top: 2rem; }
-
-.panel-title {
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: #151F26;
-  margin-bottom: 0.75rem;
-}
-
-/* With JS the tabs label each table, so the in-panel title is redundant */
-.js .panel-title {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
-}
-
-/* ── H$A 101 feature card (portal hero gradient) ── */
-.hsa-card {
-  position: relative;
-  overflow: hidden;
-  display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  gap: 3rem;
-  align-items: center;
-  padding: 3rem;
-  border-radius: 24px;
-  color: #fff;
-  background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-slate) 45%, var(--brand-primary) 100%);
-  box-shadow: 0 12px 32px rgba(17, 48, 83, 0.18);
-}
-
-/* Decorative orbs, same as the portal's original hero */
-.hsa-card::before,
-.hsa-card::after {
-  content: "";
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(60px);
-  opacity: 0.35;
-  pointer-events: none;
-}
-
-.hsa-card::before {
-  width: 240px;
-  height: 240px;
-  background: var(--accent-magenta);
-  top: -80px;
-  right: 8%;
-}
-
-.hsa-card::after {
-  width: 200px;
-  height: 200px;
-  background: var(--accent-cyan);
-  bottom: -70px;
-  left: 4%;
-}
-
-.hsa-heading,
-.hsa-body { position: relative; z-index: 1; }
-
-.page-benefits .hsa-card h2 {
-  color: #fff;
-  text-align: left;
-  font-size: clamp(2rem, 5vw, 3rem);
-  margin-bottom: 0.75rem;
-}
-
-.hsa-kicker {
-  font-size: 1.25rem;
-  line-height: 1.4;
-  color: rgba(255, 255, 255, 0.92);
-}
-
-.hsa-body p {
-  color: rgba(255, 255, 255, 0.94);
-  margin-bottom: 1rem;
-}
-
-.hsa-body p strong { color: #fff; }
-
-.hsa-body .btn { margin-top: 0.5rem; }
 
 /* ── More benefits ── */
 .benefit-groups {
@@ -451,67 +132,31 @@
 }
 
 /* ── Responsive ── */
-@media (max-width: 960px) {
-  .glance-grid { grid-template-columns: repeat(2, 1fr); }
-  .hsa-card { grid-template-columns: 1fr; gap: 1.25rem; padding: 2.25rem; }
-}
-
-/* Mobile-only hint that wide tables scroll sideways */
-.scroll-hint { display: none; }
 
 @media (max-width: 720px) {
-  .scroll-hint {
-    display: block;
-    margin: 0 0 0.6rem;
-    font-size: 0.85rem;
-    color: var(--muted);
-    text-align: center;
-  }
-
-  /* Narrower pinned first column so more of the table is visible */
-  .plan-table tbody th[scope="row"],
-  .premium-table tbody th[scope="row"] {
-    min-width: 7.5rem;
-    max-width: 8.5rem;
-    white-space: normal;
-    padding: 0.7rem 0.75rem;
-    font-size: 0.92rem;
-  }
-
-  .plan-table td,
-  .premium-table td { padding: 0.7rem 0.75rem; }
 
   .benefit-groups { grid-template-columns: 1fr; }
   .page-benefits .card.benefit-group { padding: 1.5rem; }
-  .hsa-card { padding: 1.75rem 1.5rem; border-radius: 20px; }
   .hero-actions .btn,
   .contact-actions .btn { width: 100%; justify-content: center; }
   .hero-actions,
   .contact-actions { width: 100%; max-width: 22rem; margin: 0 auto; }
   .page-benefits .section-intro { text-align: left; }
-  .table-footnote { text-align: left; }
-  .tab { padding: 0.5rem 1rem; font-size: 0.95rem; }
 }
 
-@media (max-width: 480px) {
-  .glance-grid { gap: 0.75rem; }
-  .page-benefits .card.glance-card { padding: 1.1rem 0.75rem; }
-  .glance-label { font-size: 0.9rem; }
+/* Three cards don't split evenly into two columns, so stack them on phones/tablets */
+@media (max-width: 720px) {
+  .glance-grid { grid-template-columns: 1fr; gap: 0.75rem; }
+  .page-benefits .card.glance-card { padding: 1.1rem 1rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tab, .btn { transition: none; }
+  .btn { transition: none; }
 }
 
 /* ═══════════════════════════════════════════════════════════════
    Time off, photo sliders, and employee resource communities
    ═══════════════════════════════════════════════════════════════ */
-
-/* More top-level links than the original nav, so tighten the gap a little */
-.page-benefits {
-  --nav-gap: 1.35rem;
-}
-
 /* ── Time off ── */
 .timeoff-grid {
   margin-top: 2.5rem;
@@ -761,4 +406,308 @@
   .erc-logo { max-width: 200px; }
   .erc-cta .btn { width: 100%; max-width: 22rem; justify-content: center; }
   .carousel-btn { width: 40px; height: 40px; }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Coverage (medical, dental, vision)
+   ═══════════════════════════════════════════════════════════════ */
+
+.page-benefits .card.coverage-card {
+  padding: 2.25rem 2.5rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.coverage-card > h3:first-of-type {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #151F26;
+  margin-bottom: 0.25rem;
+}
+
+/* Dental and vision sit side by side under medical */
+.coverage-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.page-benefits .card.coverage-compact { padding: 1.75rem 2rem; }
+.coverage-compact > h3:first-of-type { font-size: 1.5rem; }
+.coverage-compact .plan-pills { margin-bottom: 1rem; }
+.coverage-compact .coverage-note { margin-top: auto; }
+
+.coverage-lead {
+  color: var(--body-text);
+  margin-bottom: 1.25rem;
+}
+
+/* Plan names as pills, in the portal's blue */
+.plan-pills {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.plan-pills li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  background: var(--brand-blue-pale);
+  border: 1px solid var(--brand-blue-light);
+  color: var(--brand-navy);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.pill-note {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--brand-slate);
+}
+
+.coverage-subhead {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brand-slate);
+  margin-bottom: 0.6rem;
+}
+
+.coverage-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-bottom: 1.25rem;
+}
+
+.coverage-list li {
+  position: relative;
+  padding-left: 1.4rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--body-text);
+}
+
+.coverage-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--brand-primary);
+}
+
+.coverage-note {
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.coverage-note + .coverage-note { margin-top: 0.75rem; }
+
+/* ═══════════════════════════════════════════════════════════════
+   Table of contents + content panes
+   Sticky list of categories on the left; the chosen category's content slides in on the right.
+   ═══════════════════════════════════════════════════════════════ */
+
+.explorer {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 3rem;
+  align-items: start;
+  margin-bottom: 6rem;
+}
+
+/* ── Table of contents (static on the left while you scroll) ── */
+.toc {
+  position: sticky;
+  top: 1.5rem;
+}
+
+/* Back to the home view. Only appears once a category is open; it holds its space so the list doesn't jump. */
+.toc-home {
+  display: inline-block;
+  margin: 0 0 0.5rem 0.85rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--brand-primary);
+}
+
+.toc-home:hover { text-decoration: underline; }
+.is-home .toc-home { visibility: hidden; }
+
+.toc-link {
+  display: block;
+  padding: 0.6rem 0.85rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #212121;
+  transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+.toc-link:hover {
+  color: var(--brand-primary);
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.toc-link[aria-selected="true"] {
+  background: #fff;
+  color: var(--brand-primary);
+  box-shadow: var(--shadow);
+}
+
+.toc-link:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+}
+
+/* ── Panes ── */
+.panes {
+  /* Room for card shadows while the slide-in animation is clipped at the sides */
+  margin: 0 -1rem;
+  padding: 0 1rem 1rem;
+  overflow-x: clip;
+  min-height: 34rem;
+}
+
+.js .pane[hidden] { display: none; }
+
+.js .pane.is-entering {
+  animation: pane-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes pane-in {
+  from { opacity: 0; transform: translateX(36px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* Pane headings read left-aligned next to the table of contents */
+.pane > h2 {
+  font-size: clamp(1.75rem, 4.5vw, 2.25rem);
+  font-weight: 600;
+  color: #151F26;
+  margin-bottom: 1rem;
+}
+
+/* Sub-sections inside a pane (e.g. Global Impact Day and ERCs under Community) */
+.pane-sub {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #151F26;
+  margin: 3.5rem 0 0.75rem;
+}
+
+.pane-sub + .benefit-groups { margin-top: 0; }
+.pane > .coverage-card { margin-top: 2rem; }
+
+.page-benefits .pane .section-intro {
+  margin-left: 0;
+  margin-right: 0;
+  text-align: left;
+  max-width: 42rem;
+}
+
+/* Pane contents were laid out for a full-width page, so tune them for the narrower pane */
+.pane .prep-grid { grid-template-columns: 1fr 1fr; gap: 2rem 2.5rem; margin-top: 2rem; }
+.pane .timeoff-grid { grid-template-columns: 1fr 1fr; margin-top: 2rem; }
+.pane .benefit-groups,
+.pane .carousel,
+.pane .erc-grid { margin-top: 2rem; }
+.pane .erc-grid { gap: 2.75rem 2rem; }
+.pane .erc-item { flex-basis: calc((100% - 4rem) / 3); }
+.pane .erc-cta { justify-content: flex-start; }
+
+/* ── Tablet and phone: the table of contents becomes a sticky strip across the top ── */
+@media (max-width: 900px) {
+  .explorer {
+    /* minmax(0, …) stops the wide, scrollable table-of-contents strip from stretching the column */
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+  }
+
+  .toc {
+    top: 0;
+    z-index: 50;
+    margin: 0 -1.25rem;
+    padding: 0.6rem 1.25rem;
+    background: rgba(255, 255, 255, 0.92);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .toc-list {
+    display: flex;
+    gap: 0.35rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .toc-list::-webkit-scrollbar { display: none; }
+
+  .toc {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .toc-list { flex: 1; min-width: 0; }
+
+  .toc-home {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 0.5rem 0.6rem;
+    white-space: nowrap;
+  }
+
+  .is-home .toc-home { display: none; }
+
+  .toc-link {
+    flex: 0 0 auto;
+    padding: 0.5rem 0.95rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    white-space: nowrap;
+  }
+
+  .toc-link[aria-selected="true"] {
+    background: #2586fc;
+    color: #fff;
+    box-shadow: none;
+  }
+
+  .panes { min-height: 0; }
+  .pane .prep-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  .pane .timeoff-grid { grid-template-columns: 1fr; }
+  .pane .erc-item { flex-basis: 100%; }
+  .coverage-duo { grid-template-columns: 1fr; }
+  .page-benefits .card.coverage-card,
+  .page-benefits .card.coverage-compact { padding: 1.5rem; }
+  .pane .erc-cta { justify-content: center; }
+}
+
+@media (max-width: 1100px) and (min-width: 901px) {
+  .pane .erc-item { flex-basis: calc((100% - 2rem) / 2); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .pane.is-entering { animation: none; }
+  .toc-link { transition: none; }
 }
