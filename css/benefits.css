@@ -353,9 +353,10 @@
 .page-benefits .card.story-card {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-  gap: 2rem;
   width: 100%;
   margin: 0;
+  padding: 0;
+  overflow: hidden;
 }
 
 /* The photo fills its half of the card. Reuses the slider's photo slot, so the same
@@ -364,13 +365,15 @@
   aspect-ratio: auto;
   min-height: 21rem;
   height: 100%;
+  border: 0;
+  border-radius: 0;
   box-shadow: none;
 }
 
 .story-body {
   display: flex;
   flex-direction: column;
-  padding: 0.5rem 0 0.25rem;
+  padding: 2rem 2rem 1.75rem;
 }
 
 .story-mark {
@@ -405,9 +408,9 @@
 
 @media (max-width: 720px) {
   /* Photo on top, quote below */
-  .page-benefits .card.story-card { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .page-benefits .card.story-card { grid-template-columns: minmax(0, 1fr); }
   .story-photo { min-height: 0; height: auto; aspect-ratio: 4 / 3; }
-  .story-body { padding: 0; }
+  .story-body { padding: 1.5rem; }
 }
 
 /* ── Employee resource communities ──
@@ -785,34 +788,29 @@
 
 /* ═══════════════════════════════════════════════════════════════
    Open layout
-   Inside the panes, content sits directly on the page and each section is separated by a
-   soft grey line, instead of being boxed into white cards.
+   Inside the panes, content sits directly on the page: no boxes and no divider lines, just
+   space between sections. Spotlight story cards stay as white cards so the quotes are easy
+   to read.
    ═══════════════════════════════════════════════════════════════ */
 .page-benefits .pane .card {
   background: transparent;
   border: 0;
-  border-top: 1px solid rgba(17, 48, 83, 0.14);
   border-radius: 0;
   box-shadow: none;
-}
-
-.page-benefits .pane .card.coverage-card,
-.page-benefits .pane .card.coverage-compact,
-.page-benefits .pane .card.benefit-group,
-.page-benefits .pane .card.timeoff-card {
-  padding: 1.75rem 0 0.5rem;
-}
-
-/* Stories read as photo + quote, so no line above them */
-.page-benefits .pane .card.story-card {
-  border-top: 0;
   padding: 0;
 }
 
+.page-benefits .pane .card.story-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
 /* More room between sections now that there are no card edges */
-.pane .coverage-duo { gap: 2.5rem; margin-top: 1.75rem; }
-.pane .benefit-groups { gap: 2.25rem 2.5rem; }
-.pane .timeoff-grid { gap: 2.25rem 2.5rem; }
+.pane .coverage-duo { gap: 2.5rem; margin-top: 2.5rem; }
+.pane .benefit-groups { gap: 2.5rem; }
+.pane .timeoff-grid { gap: 2.5rem; }
 .pane > .coverage-card { margin-top: 2.25rem; }
 
 /* Time-off items were centered inside cards; left-align them to match the rest */
@@ -827,18 +825,14 @@
   text-align: left;
 }
 
-/* The section title no longer needs its own underline: the line above the section does that job */
+/* The benefit group titles no longer need an underline */
 .pane .benefit-group h3 {
   padding-bottom: 0;
   border-bottom: 0;
 }
 
 @media (max-width: 720px) {
-  .page-benefits .pane .card.coverage-card,
-  .page-benefits .pane .card.coverage-compact,
-  .page-benefits .pane .card.benefit-group,
-  .page-benefits .pane .card.timeoff-card { padding: 1.5rem 0 0.25rem; }
   .pane .coverage-duo,
   .pane .benefit-groups,
-  .pane .timeoff-grid { gap: 1.75rem; }
+  .pane .timeoff-grid { gap: 2rem; }
 }
