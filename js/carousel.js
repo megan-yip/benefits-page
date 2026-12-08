@@ -1,5 +1,7 @@
 /**
- * Sliders ([data-carousel]): the Global Impact Day / ERC photo sliders and the spotlight story sliders.
+ * Sliders ([data-carousel]): the photo sliders and the spotlight story sliders.
+ * app.js calls BenefitsCarousel.mount(container) after it renders a benefits profile, and
+ * unmount() before swapping to another one.
  *
  * The track is a native scroll-snap container, so touch swiping, trackpads and
  * keyboard arrows (when the track is focused) work with no JS. This script adds
@@ -11,10 +13,7 @@
  * file with the right name into the folder; no HTML edits needed.
  */
 (function () {
-  var roots = Array.prototype.slice.call(document.querySelectorAll('[data-carousel]'));
-  if (!roots.length) return;
-
-  document.documentElement.classList.add('js');
+  var cleanups = [];
 
   var EXTENSIONS = ['jpg', 'jpeg', 'png', 'webp'];
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -114,14 +113,26 @@
       window.requestAnimationFrame(function () { update(); ticking = false; });
     }, { passive: true });
 
-    window.addEventListener('resize', function () { buildDots(); update(); });
+    function onResize() { buildDots(); update(); }
+    window.addEventListener('resize', onResize);
+    cleanups.push(function () { window.removeEventListener('resize', onResize); });
 
     buildDots();
     update();
   }
 
-  roots.forEach(function (root) {
-    Array.prototype.forEach.call(root.querySelectorAll('.carousel-slide img'), watchImage);
-    setup(root);
-  });
+  function mount(scope) {
+    var roots = Array.prototype.slice.call((scope || document).querySelectorAll('[data-carousel]'));
+    roots.forEach(function (root) {
+      Array.prototype.forEach.call(root.querySelectorAll('.carousel-slide img'), watchImage);
+      setup(root);
+    });
+  }
+
+  function unmount() {
+    cleanups.forEach(function (fn) { fn(); });
+    cleanups = [];
+  }
+
+  window.BenefitsCarousel = { mount: mount, unmount: unmount };
 })();

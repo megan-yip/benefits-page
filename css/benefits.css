@@ -836,3 +836,127 @@
   .pane .benefit-groups,
   .pane .timeoff-grid { gap: 2rem; }
 }
+
+/* ═══════════════════════════════════════════════════════════════
+   Profile picker (location + employee type) and the "viewing" bar
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Keep the footer at the bottom of the screen while only the short picker is showing */
+body.page-benefits {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.page-benefits main { flex: 1 0 auto; width: 100%; }
+
+/* Author display rules would otherwise beat the browser's [hidden] */
+.page-benefits [hidden] { display: none !important; }
+
+.gate {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 4rem;
+}
+
+.page-benefits .card.gate-card {
+  width: 100%;
+  max-width: 30rem;
+  padding: 2rem 2rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.field { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.field label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #151F26;
+}
+
+.field select {
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+  padding: 0.8rem 2.75rem 0.8rem 1rem;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #151F26;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230061D3' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat right 0.9rem center / 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+/* Placeholder option showing */
+.field select:invalid { color: var(--brand-slate); }
+
+.field select:hover { border-color: var(--brand-primary); }
+
+.field select:focus-visible {
+  outline: none;
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 3px rgba(0, 97, 211, 0.2);
+}
+
+.gate-submit {
+  align-self: stretch;
+  justify-content: center;
+  margin-top: 0.25rem;
+  padding: 0.8rem 1.2rem;
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.gate-note { text-align: center; color: var(--body-text); margin-top: 1rem; }
+
+#page-title:focus { outline: none; }
+
+/* Shows which profile is on screen, with a way back to the picker */
+.profile-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.35rem 0.4rem 0.35rem 1rem;
+  border: 1px solid rgba(17, 48, 83, 0.14);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  font-size: 0.95rem;
+  color: var(--body-text);
+}
+
+.profile-bar strong { color: #151F26; font-weight: 600; }
+
+.profile-change {
+  appearance: none;
+  padding: 0.3rem 0.85rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--brand-blue-pale);
+  color: var(--brand-primary);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.profile-change:hover { background: var(--brand-primary); color: #fff; }
+
+.profile-change:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+}
+
+#hero-extras { width: 100%; }
+#hero-extras:empty { display: none; }
+
+@media (max-width: 720px) {
+  .page-benefits .card.gate-card { padding: 1.5rem; }
+  .profile-bar { flex-wrap: wrap; justify-content: center; border-radius: 18px; padding: 0.5rem 0.75rem; }
+}
